@@ -47,21 +47,8 @@ pip install pandas numpy matplotlib scikit-learn prophet
    - Train forecasting models
    - Visualize and evaluate results
 
-## 📊 Model Evaluation
-The models are evaluated using:
-- **MAPE (Mean Absolute Percentage Error)**
-- **MAE (Mean Absolute Error)**
-- **RMSE (Root Mean Squared Error)**
-- **R² Score**
-
-## 📈 Results
-- Gradient Boosting is used for regression-based predictions.
-- Prophet is used for time-series forecasting.
-- Visualizations help in understanding seasonality and booking trends.
 
 ## 🤝 Contributing
 Contributions are welcome! Feel free to fork the repo and submit a pull request.
 
-## 📜 License
-This project is licensed under the MIT License.
 
